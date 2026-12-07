@@ -1,0 +1,12 @@
+mcp>=1.9.0
+
+[:sys_platform == "win32"]
+pywechat127>=1.9.8
+
+[dev]
+pytest>=8.0
+
+[visual]
+screen-ocr[winrt]>=0.7.0
+winrt-Windows.Globalization>=4!10.0.28000.2957
+numpy>=1.26
