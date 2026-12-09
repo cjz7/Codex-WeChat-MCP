@@ -1,4 +1,6 @@
-# Codex 微信 MCP：Windows 安装手册
+# Codex / WorkBuddy 微信 MCP：Windows 安装手册
+
+> WorkBuddy 用户请使用 [WorkBuddy 部署手册](WorkBuddy部署手册.md) 与 [独立安装脚本](install-workbuddy.ps1)，无需安装 Codex。此接入方式仍为实验性，尚未完成端到端验收；旧 Release ZIP 不包含新增脚本。下文为 Codex 安装流程。
 
 ## 先了解
 
